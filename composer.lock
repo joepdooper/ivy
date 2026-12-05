@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f32abcc201b66c3cbc3e67ddc95d1b78",
+    "content-hash": "798a0370abb9d00a10e90900fecca15a",
     "packages": [
         {
             "name": "bainternet/php-hooks",
@@ -385,53 +385,6 @@
             },
             "time": "2026-09-11T16:19:39+00:00",
             "published-time": "2026-09-11T16:21:06+00:00"
-        },
-        {
-            "name": "cluys/ivy-tags",
-            "version": "v0.1.1-alpha",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/cluys/ivy-tags.git",
-                "reference": "d1981f1cb5c7352dde4a145aae5d4bc39cb16d75"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/cluys/ivy-tags/zipball/d1981f1cb5c7352dde4a145aae5d4bc39cb16d75",
-                "reference": "d1981f1cb5c7352dde4a145aae5d4bc39cb16d75",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.5.6"
-            },
-            "type": "ivy-plugin",
-            "extra": {
-                "ivy": {
-                    "name": "Tags",
-                    "type": "filter",
-                    "interface": "Cluys\\Plugin\\Tags\\TagInterface"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Cluys\\Plugin\\Tags\\": "src/classes/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Joep Dooper"
-                }
-            ],
-            "description": "Tags plugin for ivy CMS",
-            "support": {
-                "issues": "https://github.com/cluys/ivy-tags/issues",
-                "source": "https://github.com/cluys/ivy-tags/tree/v0.1.1-alpha"
-            },
-            "time": "2026-09-05T11:23:18+00:00",
-            "published-time": "2026-09-05T11:26:16+00:00"
         },
         {
             "name": "cluys/ivy-timeline-template",
@@ -8084,7 +8037,6 @@
     "stability-flags": {
         "cluys/ivy-base-template": 15,
         "cluys/ivy-demo-template": 15,
-        "cluys/ivy-tags": 15,
         "cluys/ivy-timeline-template": 15,
         "joepdooper/ivy-cultivate": 20,
         "joepdooper/ivy-roots": 20,

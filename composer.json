@@ -24,7 +24,6 @@
     "mnsami/composer-custom-directory-installer": "^2.2",
     "cluys/ivy-demo-template": "^0.1.0@alpha",
     "cluys/ivy-base-template": "^0.1.6@alpha",
-    "cluys/ivy-tags": "^0.1.1@alpha",
     "cluys/ivy-timeline-template": "^0.1.0@alpha"
   },
   "minimum-stability": "dev",
