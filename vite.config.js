@@ -32,8 +32,7 @@ export default defineConfig(({ command }) => {
         return {
             plugins: [tailwindcss()],
             server: {
-                host: true,
-                allowedHosts: [process.env.VITE_ALLOWED_HOSTS]
+                host: true
             },
         };
     }
