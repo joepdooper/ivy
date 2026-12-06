@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "37b358568882c45b6555e2b30372b721",
+    "content-hash": "74430006eb89bad62e57dac1c695c272",
     "packages": [
         {
             "name": "bainternet/php-hooks",

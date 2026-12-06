@@ -4,10 +4,10 @@
     "sortablejs": "^1.15.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.2.1",
+    "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.5.19",
     "tailwindcss": "^4.2.1",
-    "vite": "^7.1.5",
+    "vite": "^8.4.1",
     "vite-plugin-live-reload": "^0.1.2"
   },
   "scripts": {
