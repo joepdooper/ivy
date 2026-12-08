@@ -6,10 +6,8 @@
 /public/cache/
 /public/plugins/
 /plugins/*
-!/plugins/.gitkeep
 /public/templates/
 /templates/*
-!/templates/.gitkeep
 /public/media/profile/*
 !/public/media/profile/index.html
 /logs/
