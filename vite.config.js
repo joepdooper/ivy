@@ -26,14 +26,13 @@ function getEntries(basePath) {
     return entries;
 }
 
-export default defineConfig(({ command }) => {
+export default defineConfig(({ command, mode, isPreview }) => {
     // DEV mode
-    if (command === 'serve') {
+    if (command === 'serve' && !isPreview) {
         return {
-            plugins: [tailwindcss()],
-            server: {
-                host: true
-            },
+            plugins: [
+                tailwindcss()
+            ]
         };
     }
 
