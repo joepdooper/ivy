@@ -58,6 +58,5 @@ CMD ["sh", "-c", "\
     && git config --system --add safe.directory /var/www \
     && git config --system --add safe.directory /var/ivy-cultivate \
     && git config --system --add safe.directory /var/ivy-roots \
-    && git config --system --add safe.directory /var/ivy-sprout \
     && exec apache2-foreground \
 "]
