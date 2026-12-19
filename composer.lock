@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "74430006eb89bad62e57dac1c695c272",
+    "content-hash": "d7ec6785239dc16110c60d0880b709e6",
     "packages": [
         {
             "name": "bainternet/php-hooks",
@@ -294,16 +294,16 @@
         },
         {
             "name": "cluys/ivy-base-template",
-            "version": "v0.1.6-alpha",
+            "version": "v0.1.7-alpha",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cluys/ivy-base-template.git",
-                "reference": "6a4aed41a24ea5dcfadd2e8308e0b943ce9dc76f"
+                "reference": "73ebe39727405c37b683c4d72ec9b34b5bebb25e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cluys/ivy-base-template/zipball/6a4aed41a24ea5dcfadd2e8308e0b943ce9dc76f",
-                "reference": "6a4aed41a24ea5dcfadd2e8308e0b943ce9dc76f",
+                "url": "https://api.github.com/repos/cluys/ivy-base-template/zipball/73ebe39727405c37b683c4d72ec9b34b5bebb25e",
+                "reference": "73ebe39727405c37b683c4d72ec9b34b5bebb25e",
                 "shasum": ""
             },
             "require": {
@@ -334,10 +334,10 @@
             "description": "Base system template for ivy CMS",
             "support": {
                 "issues": "https://github.com/cluys/ivy-base-template/issues",
-                "source": "https://github.com/cluys/ivy-base-template/tree/v0.1.6-alpha"
+                "source": "https://github.com/cluys/ivy-base-template/tree/v0.1.7-alpha"
             },
-            "time": "2026-11-06T15:51:14+00:00",
-            "published-time": "2026-11-06T15:52:54+00:00"
+            "time": "2026-12-19T18:54:47+00:00",
+            "published-time": "2026-12-19T18:55:49+00:00"
         },
         {
             "name": "cluys/ivy-demo-template",
@@ -1527,7 +1527,7 @@
             "dist": {
                 "type": "path",
                 "url": "../ivy-roots",
-                "reference": "d44e546ef134c5e7013b07112d1ae933b7f74c9c"
+                "reference": "81e9480f67f0816267a1463e6dcad0d51b756981"
             },
             "require": {
                 "bainternet/php-hooks": "^1.0",
@@ -1553,7 +1553,7 @@
             },
             "require-dev": {
                 "laravel/pint": "^1.29",
-                "phpstan/phpstan": "^2.4"
+                "phpstan/phpstan": "^2.1"
             },
             "type": "library",
             "autoload": {
