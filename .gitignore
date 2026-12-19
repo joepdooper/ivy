@@ -5,9 +5,11 @@
 /node_modules/
 /public/cache/
 /public/plugins/
-/plugins/
+/plugins/*
+!/plugins/index.html
 /public/templates/
-/templates/
+/templates/*
+!/templates/index.html
 /public/media/profile/*
 !/public/media/profile/index.html
 /logs/
