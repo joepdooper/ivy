@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d7ec6785239dc16110c60d0880b709e6",
+    "content-hash": "c41e9a3452ada6cb1a5834f85143f0af",
     "packages": [
         {
             "name": "bainternet/php-hooks",
@@ -1524,10 +1524,16 @@
         {
             "name": "joepdooper/ivy-roots",
             "version": "dev-plugins-composer",
-            "dist": {
-                "type": "path",
-                "url": "../ivy-roots",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/joepdooper/ivy-roots.git",
                 "reference": "f8922828d1186d47c06e2f969f63be72c5c96fdb"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/joepdooper/ivy-roots/zipball/f8922828d1186d47c06e2f969f63be72c5c96fdb",
+                "reference": "f8922828d1186d47c06e2f969f63be72c5c96fdb",
+                "shasum": ""
             },
             "require": {
                 "bainternet/php-hooks": "^1.0",
@@ -1561,6 +1567,7 @@
                     "Ivy\\": "src/"
                 }
             },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -1570,10 +1577,12 @@
                 }
             ],
             "description": "A set of classes designed to build and extend functionality in ivy",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/joepdooper/ivy-roots/issues",
+                "source": "https://github.com/joepdooper/ivy-roots/tree/plugins-composer"
+            },
+            "time": "2026-12-20T14:56:38+00:00",
+            "published-time": "2026-12-20T14:56:47+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -4537,28 +4546,33 @@
         {
             "name": "joepdooper/ivy-cultivate",
             "version": "dev-main",
-            "dist": {
-                "type": "path",
-                "url": "../ivy-cultivate",
-                "reference": "081b9a4275f7bc1abe630b483de6345518593f65"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/joepdooper/ivy-cultivate.git",
+                "reference": "f1aa0a369d24a840e63990f72692aa010ad48d16"
             },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/joepdooper/ivy-cultivate/zipball/f1aa0a369d24a840e63990f72692aa010ad48d16",
+                "reference": "f1aa0a369d24a840e63990f72692aa010ad48d16",
+                "shasum": ""
+            },
+            "default-branch": true,
             "bin": [
                 "bin/cultivate"
             ],
             "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Ivy\\Cultivate\\": "src/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
             "description": "A set of CLI tools to build and extend development in ivy",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/joepdooper/ivy-cultivate/issues",
+                "source": "https://github.com/joepdooper/ivy-cultivate/tree/main"
+            },
+            "time": "2026-12-20T16:19:15+00:00",
+            "published-time": "2026-12-20T16:19:22+00:00"
         },
         {
             "name": "kint-php/kint",
