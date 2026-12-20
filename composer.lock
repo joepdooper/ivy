@@ -4549,12 +4549,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/joepdooper/ivy-cultivate.git",
-                "reference": "f1aa0a369d24a840e63990f72692aa010ad48d16"
+                "reference": "e99f200219def9dc6ef1eb4a32ed599420880485"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/joepdooper/ivy-cultivate/zipball/f1aa0a369d24a840e63990f72692aa010ad48d16",
-                "reference": "f1aa0a369d24a840e63990f72692aa010ad48d16",
+                "url": "https://api.github.com/repos/joepdooper/ivy-cultivate/zipball/e99f200219def9dc6ef1eb4a32ed599420880485",
+                "reference": "e99f200219def9dc6ef1eb4a32ed599420880485",
                 "shasum": ""
             },
             "default-branch": true,
@@ -4571,8 +4571,8 @@
                 "issues": "https://github.com/joepdooper/ivy-cultivate/issues",
                 "source": "https://github.com/joepdooper/ivy-cultivate/tree/main"
             },
-            "time": "2026-12-20T16:19:15+00:00",
-            "published-time": "2026-12-20T16:19:22+00:00"
+            "time": "2026-12-20T19:21:38+00:00",
+            "published-time": "2026-12-20T19:21:45+00:00"
         },
         {
             "name": "kint-php/kint",
