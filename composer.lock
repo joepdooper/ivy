@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f61c4b84579245695fc59f8ea6e66dc6",
+    "content-hash": "d7ec6785239dc16110c60d0880b709e6",
     "packages": [
         {
             "name": "bainternet/php-hooks",
@@ -385,53 +385,6 @@
             },
             "time": "2026-09-11T16:19:39+00:00",
             "published-time": "2026-09-11T16:21:06+00:00"
-        },
-        {
-            "name": "cluys/ivy-timeline-template",
-            "version": "v0.1.0-alpha",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/cluys/ivy-timeline-template.git",
-                "reference": "81d28c0ca7c4e335ced62a1126dbdaad4a72c53f"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/cluys/ivy-timeline-template/zipball/81d28c0ca7c4e335ced62a1126dbdaad4a72c53f",
-                "reference": "81d28c0ca7c4e335ced62a1126dbdaad4a72c53f",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.5.6"
-            },
-            "type": "ivy-template",
-            "extra": {
-                "ivy": {
-                    "name": "Timeline",
-                    "type": "sub",
-                    "interface": "Cluys\\Template\\Timeline\\TimelineTemplate"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Cluys\\Template\\Timeline\\": "classes/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Joep Dooper"
-                }
-            ],
-            "description": "Timeline sub template for ivy CMS",
-            "support": {
-                "issues": "https://github.com/cluys/ivy-timeline-template/issues",
-                "source": "https://github.com/cluys/ivy-timeline-template/tree/v0.1.0-alpha"
-            },
-            "time": "2026-09-11T22:42:13+00:00",
-            "published-time": "2026-09-11T22:42:49+00:00"
         },
         {
             "name": "delight-im/auth",
@@ -1574,7 +1527,7 @@
             "dist": {
                 "type": "path",
                 "url": "../ivy-roots",
-                "reference": "f145a4ae797943a386c5c6f86ba164328a3a7b10"
+                "reference": "f8922828d1186d47c06e2f969f63be72c5c96fdb"
             },
             "require": {
                 "bainternet/php-hooks": "^1.0",
@@ -8033,7 +7986,6 @@
     "stability-flags": {
         "cluys/ivy-base-template": 15,
         "cluys/ivy-demo-template": 15,
-        "cluys/ivy-timeline-template": 15,
         "joepdooper/ivy-cultivate": 20,
         "joepdooper/ivy-roots": 20,
         "kint-php/kint": 20,
