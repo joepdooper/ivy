@@ -10,8 +10,6 @@
 !/public/media/profile/index.html
 /logs/
 /plugins/*
-!/plugins/index.html
 !/plugins/AGENTS.md
 /templates/*
-!/templates/index.html
 !/templates/AGENTS.md
