@@ -28,19 +28,28 @@ template and plugin environment".
 
 ## Not tracked here
 
-Everything else is gitignored and installed or symlinked at `composer install` time:
+Everything else is gitignored and installed at `composer install` time:
 
-- `vendor/joepdooper/ivy-roots` → **symlink** to `../../../ivy-roots/` — the actual framework. **All feature code lives here.**
-- `vendor/joepdooper/ivy-cultivate` → **symlink** to `../../../ivy-cultivate/` — the dev CLI.
+- `vendor/joepdooper/ivy-roots` — the core framework. **All feature code lives here.** Installed from Packagist/VCS by default. Local developers can symlink it to `../../../ivy-roots/` (see below).
+- `vendor/joepdooper/ivy-cultivate` — the dev CLI (`bin/cultivate`). Installed from Packagist/VCS by default.
 - `plugins/ivy-*` → **real directories** (copies) of plugin packages.
 - `templates/ivy-*` → **real directories** (copies) of template packages.
 
+### Local symlinked workflow (optional)
+
+By default, `composer install` downloads packages from Packagist/VCS as regular directories. If you have the sibling repositories checked out alongside `ivy/` and want symlinks instead (so edits to `../ivy-roots/` are immediately reflected in `vendor/`), add the path repository **locally only** — never commit it:
+
+```bash
+composer config --local repositories.ivy path '../ivy-*' --option symlink true --option canonical false
+```
+
+This writes to your local Composer config only. CI and fresh clones will install from Packagist/VCS without needing sibling repos present.
+
+
 ## Where to edit — read this first
 
-**Symlinked `vendor/` — writing through it appears to work but lands in the sibling repo.**
-`vendor/joepdooper/ivy-roots/src/...` resolves to `../ivy-roots/src/...`. Editing it there shows
-no diff in this repository because `vendor/` is gitignored. The edit is real, but it lives in a
-different repository.
+**Symlinked `vendor/` (opt-in) — writing through it appears to work but lands in the sibling repo.**
+If you set up the local path repository (see above), `vendor/joepdooper/ivy-roots/src/...` resolves to `../ivy-roots/src/...`. Editing it there shows no diff in this repository because `vendor/` is gitignored. The edit is real, but it lives in a different repository.
 
 > To change the framework, edit `../ivy-roots/src/` and commit it **in `../ivy-roots`**.
 

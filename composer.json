@@ -8,21 +8,6 @@
       "name": "Joep Dooper"
     }
   ],
-  "repositories": [
-    {
-      "type": "path",
-      "url": "../ivy-*",
-      "options": {
-        "symlink": true
-      },
-      "canonical": false
-    },
-    {
-      "type": "composer",
-      "url": "https://repo.packagist.org",
-      "canonical": true
-    }
-  ],
   "require": {
     "php": ">=8.5.12",
     "joepdooper/ivy-roots": "dev-plugins-composer",
