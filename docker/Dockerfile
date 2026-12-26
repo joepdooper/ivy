@@ -45,18 +45,8 @@ WORKDIR /var/www
 
 EXPOSE 80
 
-CMD ["sh", "-c", "\
-    chmod -R a+rwX \
-        /var/www/vendor \
-        /var/www/plugins \
-        /var/www/templates \
-        /var/www/cache/composer \
-        /var/www/logs \
-    && chmod a+rw \
-        /var/www/composer.json \
-        /var/www/composer.lock \
-    && git config --system --add safe.directory /var/www \
-    && git config --system --add safe.directory /var/ivy-cultivate \
-    && git config --system --add safe.directory /var/ivy-roots \
-    && exec apache2-foreground \
-"]
+COPY docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
+RUN chmod +x /usr/local/bin/docker-entrypoint.sh
+
+ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
+CMD ["apache2-foreground"]
