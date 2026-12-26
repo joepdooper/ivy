@@ -19,7 +19,7 @@
     }
   ],
   "require": {
-    "php": ">=8.5.12",
+    "php": ">=8.5.14",
     "joepdooper/ivy-roots": "dev-plugins-composer",
     "mnsami/composer-custom-directory-installer": "^2.2",
     "cluys/ivy-demo-template": "^0.1.0@alpha",
@@ -36,7 +36,7 @@
   },
   "config": {
     "platform": {
-      "php": "8.5.12"
+      "php": "8.5.14"
     },
     "allow-plugins": {
       "pestphp/pest-plugin": true,

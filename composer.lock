@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7e8818021786ca98b8f848729fbb6ffd",
+    "content-hash": "6cf875d55cbb2034dc170f5829ec4f50",
     "packages": [
         {
             "name": "bainternet/php-hooks",
@@ -1527,7 +1527,7 @@
             "dist": {
                 "type": "path",
                 "url": "../ivy-roots",
-                "reference": "f8922828d1186d47c06e2f969f63be72c5c96fdb"
+                "reference": "dd36a2549c66a3586d84ca32df9b2467397f70ca"
             },
             "require": {
                 "bainternet/php-hooks": "^1.0",
@@ -1539,10 +1539,10 @@
                 "ezyang/htmlpurifier": "dev-master",
                 "illuminate/database": "^13.5",
                 "illuminate/events": "^13.5",
-                "latte/latte": "^3.0",
+                "latte/latte": "^3.1",
                 "matthiasmullie/minify": "^1.3",
                 "nesbot/carbon": "^3.11",
-                "php": ">=8.5.12",
+                "php": ">=8.5.14",
                 "php-curl-class/php-curl-class": "^13.0",
                 "phpmailer/phpmailer": "^7.0",
                 "predis/predis": "^3.0@alpha",
@@ -1930,16 +1930,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.16.1",
+            "version": "3.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766"
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/c4507bf22f272f3d632e77322a5e17a86f1de766",
-                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/05dde16e4a413e72ac500454b4890fb5e4c27057",
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057",
                 "shasum": ""
             },
             "require": {
@@ -2028,8 +2028,8 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-12-21T21:25:25+00:00",
-            "published-time": "2026-12-21T21:38:54+00:00"
+            "time": "2026-12-26T11:48:04+00:00",
+            "published-time": "2026-12-26T11:58:22+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
@@ -4540,7 +4540,7 @@
             "dist": {
                 "type": "path",
                 "url": "../ivy-cultivate",
-                "reference": "a0801d696bf038f43c3ca1acab3a9badcff25eb6"
+                "reference": "f6c533c02846f2846b9c23779d03a30d819038c3"
             },
             "bin": [
                 "bin/cultivate"
@@ -5570,16 +5570,16 @@
         },
         {
             "name": "phpdocumentor/type-resolver",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpDocumentor/TypeResolver.git",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
                 "shasum": ""
             },
             "require": {
@@ -5622,10 +5622,10 @@
             "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
             "support": {
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
-                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
+                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1"
             },
-            "time": "2026-09-27T19:32:54+00:00",
-            "published-time": "2026-09-28T18:39:55+00:00"
+            "time": "2026-12-26T11:57:00+00:00",
+            "published-time": "2026-12-26T11:58:31+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -7988,11 +7988,11 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.5.12"
+        "php": ">=8.5.14"
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.5.12"
+        "php": "8.5.14"
     },
     "plugin-api-version": "2.11.0"
 }
