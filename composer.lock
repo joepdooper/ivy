@@ -294,16 +294,16 @@
         },
         {
             "name": "cluys/ivy-base-template",
-            "version": "v0.1.7-alpha",
+            "version": "v0.1.8-alpha",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cluys/ivy-base-template.git",
-                "reference": "73ebe39727405c37b683c4d72ec9b34b5bebb25e"
+                "reference": "2eb035252201e6777fde9c0a882934a2db70b859"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cluys/ivy-base-template/zipball/73ebe39727405c37b683c4d72ec9b34b5bebb25e",
-                "reference": "73ebe39727405c37b683c4d72ec9b34b5bebb25e",
+                "url": "https://api.github.com/repos/cluys/ivy-base-template/zipball/2eb035252201e6777fde9c0a882934a2db70b859",
+                "reference": "2eb035252201e6777fde9c0a882934a2db70b859",
                 "shasum": ""
             },
             "require": {
@@ -334,10 +334,10 @@
             "description": "Base system template for ivy CMS",
             "support": {
                 "issues": "https://github.com/cluys/ivy-base-template/issues",
-                "source": "https://github.com/cluys/ivy-base-template/tree/v0.1.7-alpha"
+                "source": "https://github.com/cluys/ivy-base-template/tree/v0.1.8-alpha"
             },
-            "time": "2026-12-19T18:54:47+00:00",
-            "published-time": "2026-12-19T18:55:49+00:00"
+            "time": "2026-12-19T19:03:22+00:00",
+            "published-time": "2026-12-27T12:32:27+00:00"
         },
         {
             "name": "cluys/ivy-demo-template",
@@ -1527,7 +1527,7 @@
             "dist": {
                 "type": "path",
                 "url": "../ivy-roots",
-                "reference": "dd36a2549c66a3586d84ca32df9b2467397f70ca"
+                "reference": "e67feb9eb7a350a4718b715006c4ff2efefdcd57"
             },
             "require": {
                 "bainternet/php-hooks": "^1.0",
