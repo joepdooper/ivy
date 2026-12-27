@@ -12,6 +12,14 @@ for path in vendor plugins templates cache logs; do
     fi
 done
 
+# In rootless Podman mappt www-data (UID 33) naar een andere host-UID dan de
+# eigenaar van de gemountte bestanden. Zorg dat cache en logs schrijfbaar zijn.
+for dir in cache logs; do
+    if [ -d "$dir" ]; then
+        chmod 777 "$dir"
+    fi
+done
+
 for file in composer.json composer.lock; do
     if [ -e "$file" ]; then
         chmod a+rw "$file"
