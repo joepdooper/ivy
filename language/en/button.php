@@ -9,4 +9,6 @@ return [
     'download' => 'Download',
     'install' => 'Install',
     'uninstall' => 'Uninstall',
+    'activate' => 'Activate',
+    'deactivate' => 'Deactivate',
 ];
