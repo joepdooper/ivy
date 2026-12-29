@@ -16,8 +16,6 @@ template and plugin environment".
 
 `../ivy-roots` — core framework (`Ivy\` namespace).  
 `../ivy-cultivate` — dev CLI (`bin/cultivate`).  
-`../ivy-base-template`, `../ivy-demo-template`, `../ivy-timeline-template` — templates.  
-`../ivy-tags`, `../ivy-contacts`, `../ivy-nextcloud-api` — plugins.  
 
 ## Tracked here
 
